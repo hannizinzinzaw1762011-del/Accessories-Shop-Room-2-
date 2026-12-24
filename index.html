@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessories Shop</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+
+    <style>
+        /* Hero Banner */
+        .banner {
+            background-color: rgba(250, 247, 242, 0.88);
+            color: rgb(44, 38, 35);
+            border-radius: 15px 5px 30px 5px;
+            max-width: 85%;
+        }
+
+        .banner h1 {
+            font-size: 48px;
+            text-shadow: 3px 3px 4px rgba(255, 255, 255, 0.85);
+            color: rgb(44, 38, 35);
+        }
+
+        .banner p {
+            font-size: 28px;
+            color: rgb(92, 79, 70);
+        }
+
+        .banner a {
+            background-color: rgb(166, 124, 82);
+            color: white;
+        }
+
+        .banner a:hover {
+            background-color: rgb(138, 99, 61);
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .banner {
+                max-width: 92%;
+            }
+            .banner h1 {
+                font-size: 24px;
+            }
+            .banner p {
+                font-size: 16px;
+            }
+        }
+
+        /* Top Categories */
+        .top-section {
+            background-color: rgb(245, 240, 235);
+        }
+
+        .top-img {
+            width: 100px;
+            height: 100px;
+            background-color: white;
+            border: 1px solid rgb(166, 124, 82);
+            transition: all 0.4s ease;
+        }
+
+        .top-img:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 5px rgba(0, 0, 0, 0.15);
+        }
+
+        .category-title {
+            color: rgb(44, 38, 35);
+        }
+
+        /* Menu Links */
+        .menu-links a {
+            color: rgb(120, 112, 106);
+            transition: all 0.4s ease;
+        }
+
+        .menu-links a.all {
+            color: rgb(166, 124, 82);
+            border-bottom: 2px solid rgb(166, 124, 82);
+        }
+
+        .menu-links a:hover {
+            color: rgb(166, 124, 82);
+            font-weight: bold;
+        }
+
+        /* Trendy Items Cards */
+        .card {
+            border-radius: 15px;
+            transition: all 0.4s ease;
+        }
+
+        .new {
+            background-color: rgb(166, 124, 82);
+            color: rgb(255, 255, 255);
+            font-size: 14px;
+            border-top-left-radius: 15px;
+        }
+
+        .card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .card img {
+            height: 180px;
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+        }
+
+        .price-new {
+            color: rgb(166, 124, 82);
+        }
+
+        .price-old {
+            color: rgb(168, 160, 155);
+        }
+
+        /* Two Columns Row */
+        .card-row {
+            border-radius: 15px 50px 30px 5px;
+            box-shadow: rgba(207, 201, 185, 0.425) 0px 1px 2px 0px, rgba(207, 201, 185, 0.473) 0px 2px 6px 2px;
+        }
+
+        .card-row img {
+            width: 50%;
+            height: 250px;
+            border-radius: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Banner -->
+    <div class="position-relative w-100 overflow-hidden" style="min-height: 400px; max-height: 70vh;">
+        <img class="w-100 h-100 object-fit-cover d-block" src="GPW-Img/banner7.png" style="min-height: 400px; max-height: 70vh;" alt="Accessories shop banner">
+        <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center p-3">
+            <div class="banner text-center p-4">
+                <h1 class="text-uppercase fw-bold fs-3">˚꒰აAccessories Shop໒꒱˚</h1>
+                <p>Stylish and timeless accessories to make every outfit look better.</p>
+                <a href="https://thekawaiishoppu.com/collections/accessories?srsltid=AY6E961_qheoYn1e7KhEmYplmDhOHhQt4jePtdU1-vSu7xcb0Xtq4MbA" class="btn btn-sm text-decoration-none px-3 py-2">Shop Now ↗</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Top Categories -->
+    <div class="container-fluid top-section py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Top Categories</h2>
+            <div class="row text-center">
+                <div class="lg:col-2 md:col-4 sm:col-6 mb-3">
+                    <div class="top-img rounded-circle p-1 mx-auto mb-2 overflow-hidden">
+                        <img class="w-100 h-100 object-fit-cover rounded-circle" src="GPW-Img/GroupWork7Bracelets.jpg" alt="Bracelets">
+                    </div>
+                    <h6 class="fw-bold category-title">Bracelets</h6>
+                </div>
+
+                <div class="lg:col-2 md:col-4 sm:col-6 mb-3">
+                    <div class="top-img rounded-circle p-1 mx-auto mb-2 overflow-hidden">
+                        <img class="w-100 h-100 object-fit-cover rounded-circle" src="GPW-Img/GroupWork8Glasses.jpg" alt="Eyewear Glasses">
+                    </div>
+                    <h6 class="fw-bold category-title">Eyewear Glasses</h6>
+                </div>
+
+                <div class="lg:col-2 md:col-4 sm:col-6 mb-3">
+                    <div class="top-img rounded-circle p-1 mx-auto mb-2 overflow-hidden">
+                        <img class="w-100 h-100 object-fit-cover rounded-circle" src="GPW-Img/GroupWork2Belts.jpg" alt="Belts">
+                    </div>
+                    <h6 class="fw-bold category-title">Belts</h6>
+                </div>
+
+                <div class="lg:col-2 md:col-4 sm:col-6 mb-3">
+                    <div class="top-img rounded-circle p-1 mx-auto mb-2 overflow-hidden">
+                        <img class="w-100 h-100 object-fit-cover rounded-circle" src="GPW-Img/GroupWork1Necklaces.jpg" alt="Necklaces">
+                    </div>
+                    <h6 class="fw-bold category-title">Necklaces</h6>
+                </div>
+
+                <div class="lg:col-2 md:col-4 sm:col-6 mb-3">
+                    <div class="top-img rounded-circle p-1 mx-auto mb-2 overflow-hidden">
+                        <img class="w-100 h-100 object-fit-cover rounded-circle" src="GPW-Img/GroupWork1Earringss.jpg" alt="Earrings">
+                    </div>
+                    <h6 class="fw-bold category-title">Earrings</h6>
+                </div>
+
+                <div class="lg:col-2 md:col-4 sm:col-6 mb-3">
+                    <div class="top-img rounded-circle p-1 mx-auto mb-2 overflow-hidden">
+                        <img class="w-100 h-100 object-fit-cover rounded-circle" src="GPW-Img/GroupWork3Headbands.jpg" alt="Headbands">
+                    </div>
+                    <h6 class="fw-bold category-title">Headbands</h6>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Trendy Items Title Text -->
+    <div class="container my-5">
+        <h2 class="text-center fw-bold mb-3">•⋅⋯Trendy Items⋯⋅•</h2>
+
+        <!-- Menu Section -->
+        <div class="d-flex justify-content-center menu-links mb-4">
+            <a href="#" class="all fw-bold text-decoration-none ms-3 me-3 my-1 pb-1">All</a>
+            <a href="#" class="text-decoration-none ms-3 me-3 my-1 pb-1">Featured</a>
+            <a href="#" class="text-decoration-none ms-3 me-3 my-1 pb-1">New</a>
+            <a href="#" class="text-decoration-none ms-3 me-3 my-1 pb-1">On Sale</a>
+            <a href="#" class="text-decoration-none ms-3 me-3 my-1 pb-1">Deal</a>
+        </div>
+
+        <!-- Trendy Items Cards (4 per row on md, 2 per row on sm) -->
+        <div class="row mt-5">
+            <!-- Card 1 -->
+            <div class="md:col-3 sm:col-6 mb-4">
+                <div class="card border-0 position-relative">
+                    <span class="new position-absolute top-0 start-0 fw-bold py-1 px-3">New</span>
+                    <img class="w-100 object-fit-cover" src="GPW-Img/belt.jpg" alt="90s Low Rise Belt with Lace Trim">
+                    <div class="card-body">
+                        <h5 class="fw-bold mb-2">90s Low Rise Belt with Lace Trim</h5>
+                        <p class="mb-0 fw-bold price-new">$20.00 <span class="price-old text-decoration-line-through ms-2">$22.00</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="md:col-3 sm:col-6 mb-4">
+                <div class="card border-0 position-relative">
+                    <span class="new position-absolute top-0 start-0 fw-bold py-1 px-3">New</span>
+                    <img class="w-100 object-fit-cover" src="GPW-Img/headband.jpg" alt="Y2K Wide Fabric Headbands">
+                    <div class="card-body">
+                        <h5 class="fw-bold mb-2">Y2K Wide Fabric Headbands</h5>
+                        <p class="mb-0 fw-bold price-new">$13.00 <span class="price-old text-decoration-line-through ms-2">$15.00</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="md:col-3 sm:col-6 mb-4">
+                <div class="card border-0 position-relative">
+                    <span class="new position-absolute top-0 start-0 fw-bold py-1 px-3">New</span>
+                    <img class="w-100 object-fit-cover" src="GPW-Img/ovalglasses.jpg" alt="Oval Frames Siren Glasses">
+                    <div class="card-body">
+                        <h5 class="fw-bold mb-2">Oval Frames Siren Glasses</h5>
+                        <p class="mb-0 fw-bold price-new">$28.00 <span class="price-old text-decoration-line-through ms-2">$30.00</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="md:col-3 sm:col-6 mb-4">
+                <div class="card border-0 position-relative">
+                    <span class="new position-absolute top-0 start-0 fw-bold py-1 px-3">New</span>
+                    <img class="w-100 object-fit-cover" src="GPW-Img/bracelet.jpg" alt="Coquette Ceramic Flower Bracelet">
+                    <div class="card-body">
+                        <h5 class="fw-bold mb-2">Coquette Ceramic Flower Bracelet</h5>
+                        <p class="mb-0 fw-bold price-new">$14.00 <span class="price-old text-decoration-line-through ms-2">$16.00</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="md:col-3 sm:col-6 mb-4">
+                <div class="card border-0 position-relative">
+                    <img class="w-100 object-fit-cover" src="GPW-Img/keychain.jpg" alt="Pompompurin Keychain Charm">
+                    <div class="card-body">
+                        <h5 class="fw-bold mb-2">Pompompurin Keychain Charm</h5>
+                        <p class="mb-0 fw-bold price-new">$10.00 <span class="price-old text-decoration-line-through ms-2">$12.00</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="md:col-3 sm:col-6 mb-4">
+                <div class="card border-0 position-relative">
+                    <span class="new position-absolute top-0 start-0 fw-bold py-1 px-3">New</span>
+                    <img class="w-100 object-fit-cover" src="GPW-Img/necklace.jpg" alt="Hippie Clay Disk Necklaces">
+                    <div class="card-body">
+                        <h5 class="fw-bold mb-2">Hippie Clay Disk Necklaces</h5>
+                        <p class="mb-0 fw-bold price-new">$15.00 <span class="price-old text-decoration-line-through ms-2">$17.00</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 7 -->
+            <div class="md:col-3 sm:col-6 mb-4">
+                <div class="card border-0 position-relative">
+                    <img class="w-100 object-fit-cover" src="GPW-Img/jade.jpg" alt="Vintage Fancy Jade Bracelets">
+                    <div class="card-body">
+                        <h5 class="fw-bold mb-2">Vintage Fancy Jade Bracelets</h5>
+                        <p class="mb-0 fw-bold price-new">$29.00 <span class="price-old text-decoration-line-through ms-2">$32.00</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 8 -->
+            <div class="md:col-3 sm:col-6 mb-4">
+                <div class="card border-0 position-relative">
+                    <img class="w-100 object-fit-cover" src="GPW-Img/button.jpg" alt="Y2K Chunky Button Headbands">
+                    <div class="card-body">
+                        <h5 class="fw-bold mb-2">Y2K Chunky Button Headbands</h5>
+                        <p class="mb-0 fw-bold price-new">$15.00 <span class="price-old text-decoration-line-through ms-2">$20.00</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2 Columns Card Row -->
+    <div class="container my-5">
+        <div class="row">
+            <!-- Big Card 1 -->
+            <div class="md:col-6 mb-3">
+                <div class="card card-row d-flex flex-row align-items-center overflow-hidden border">
+                    <img class="object-fit-cover" src="GPW-Img/hat.jpg" alt="Free hat promotion">
+                    <div class="card-body">
+                        <h4 class="card-title fw-bold">Christmas Promotion✦</h4>
+                        <p class="card-text">Buy 3 or more items and get 5% off + this hat free!</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Big Card 2 -->
+            <div class="md:col-6 mb-3">
+                <div class="card card-row d-flex flex-row align-items-center overflow-hidden border">
+                    <img class="object-fit-cover" src="GPW-Img/freekeychain.jpg" alt="Free keychain promotion">
+                    <div class="card-body">
+                        <h4 class="card-title fw-bold">Holiday Bundle✦</h4>
+                        <p class="card-text">Buy 2 or more items and get this keychain free!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</body>
+</html>
